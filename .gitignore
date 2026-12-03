@@ -1,0 +1,26 @@
+# .NET / Visual Studio build & user files
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.pdb
+
+# Release binaries & archives (upload these to GitHub Releases instead)
+*.exe
+*.zip
+production version/
+PurpleMemoryCleaner-v1.0.2-Standalone/
+Purple Memory Cleaner Git/
+
+# Local dev notes & loose screenshots
+EXTRA INSTRUCTIONS.txt
+*.jpg
+
+# OS & editor files
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PurpleMemoryCleaner.Tests/PurpleMemoryCleaner.Tests.csproj" />
+  <Project Path="PurpleMemoryCleaner/PurpleMemoryCleaner.csproj" />
+</Solution>
